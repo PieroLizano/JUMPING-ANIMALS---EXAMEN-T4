@@ -132,6 +132,16 @@
             text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
         }
         #hud b { color: var(--gold); }
+
+        /* ---------- Botón de pausa ---------- */
+        #pauseBtn {
+            position: fixed; top: 16px; right: 16px;
+            width: 44px; height: 44px;
+            font-size: 0.9rem; letter-spacing: -2px; color: white; cursor: pointer;
+            background: rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.3); border-radius: 50%;
+        }
+        #pauseBtn:hover { background: rgba(255, 213, 79, 0.35); border-color: var(--gold); }
     </style>
 
     <!-- El importmap SIEMPRE antes del script del módulo -->
@@ -147,6 +157,9 @@
 <body>
     <!-- Puntaje y récord durante la partida -->
     <div id="hud" class="hidden">Puntaje: <b id="score">0</b> · Récord: <b id="best">0</b></div>
+
+    <!-- Botón de pausa -->
+    <button id="pauseBtn" class="hidden" title="Pausa (P)">❚❚</button>
 
     <!-- Menú de niveles -->
     <div id="menu" class="screen">
@@ -183,6 +196,10 @@
                 <span class="label">Moverte (un paso por pulsación)</span>
             </div>
             <div class="control-row">
+                <span class="keys"><kbd>P</kbd></span>
+                <span class="label">Pausa</span>
+            </div>
+            <div class="control-row">
                 <span class="keys"><kbd>Esc</kbd></span>
                 <span class="label">Volver al menú</span>
             </div>
@@ -199,6 +216,16 @@
             <button id="toMenu" class="btn secondary">Menú</button>
         </div>
         <p class="hint">Enter o Espacio para reintentar · Esc para el menú</p>
+    </div>
+
+    <!-- Pantalla de pausa -->
+    <div id="pause" class="screen hidden">
+        <div class="panel">
+            <h1 class="title">Pausa</h1>
+            <button id="resume" class="btn">Continuar</button>
+            <button id="pauseMenu" class="btn secondary">Menú</button>
+        </div>
+        <p class="hint">P para continuar · Esc para el menú</p>
     </div>
 
     <script type="module" src="main.js"></script>
