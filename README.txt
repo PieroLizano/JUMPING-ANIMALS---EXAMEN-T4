@@ -20,6 +20,7 @@ CONTROLES
   Flechas o WASD     Mover (un paso por pulsacion)
   Izquierda/derecha sobre una plataforma (nivel 2): salto largo
   Enter / Espacio    Reintentar (en Game over)
+  P                  Pausa
   Esc                Volver al menu
  
 COMO EJECUTAR EN TU COMPUTADOR
