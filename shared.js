@@ -11,10 +11,10 @@ export const HOP_HEIGHT = 0.6;  // qué tan alto es un salto normal
 
 
 //  2. OBJETOS COMPARTIDOS
-export const player = new THREE.Group();    // el personaje (gallina o rana)
+export const player = new THREE.Group();    // el personaje 
 export const target = new THREE.Vector3();  // casilla a la que se dirige el personaje
 
-// Estado del salto actual (lo usan main.js y el salto largo del nivel 2)
+// Estado del salto actual 
 export const hop = {
     t: 1,                   // avance: 0 = empieza, 1 = terminado
     time: HOP_TIME,         // duración del salto actual
